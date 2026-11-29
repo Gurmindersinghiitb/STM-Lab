@@ -1,0 +1,165 @@
+[
+  {
+    "title": "Postdoctoral Researchers",
+    "status": "current",
+    "members": [
+      {
+        "name": "Dr. Roshan Kumar Jha",
+        "research": "Additive manufacturing simulations",
+        "details": "PhD, IIT Kharagpur"
+      },
+      {
+        "name": "Dr. Vivek Kumar",
+        "research": "Additive manufacturing of multi-materials",
+        "details": "PhD, NIT Jalandhar"
+      }
+    ]
+  },
+  {
+    "title": "Doctoral Researchers",
+    "status": "current",
+    "members": [
+      {
+        "name": "G. Sri Bharani",
+        "research": "Additive manufacturing of copper-based alloys using low-cost extrusion printing and sintering",
+        "details": "PMRF candidate; sole supervision"
+      },
+      {
+        "name": "Mithilesh Singh",
+        "research": "Additive manufacturing of multi-metal materials for aerospace applications",
+        "details": "PMRF candidate; co-supervisor: Sushil Mishra"
+      },
+      {
+        "name": "Harish Gunjal",
+        "research": "Fabrication of high-temperature polymer (SPEEK) using in-situ precipitation 3D printing",
+        "details": "Sole supervision"
+      },
+      {
+        "name": "Debashish Debbarma",
+        "research": "Fabrication of maraging steel-based composites using directed energy deposition",
+        "details": "Sole supervision"
+      },
+      {
+        "name": "Nikhil Pandya",
+        "research": "Additive manufacturing of high-temperature ceramic composites (SiC/C)",
+        "details": "Sole supervision"
+      },
+      {
+        "name": "Vishal Routela",
+        "research": "4D printing of PLA-PETG composites for biomedical applications",
+        "details": "IITB–Monash joint supervision"
+      },
+      {
+        "name": "Vinay Sharma",
+        "research": "Fabrication of multi-sensor in-built soft actuators using 3D printing",
+        "details": "Co-supervision; supervisor: Prof. Abhishek Gupta"
+      }
+    ]
+  },
+  {
+    "title": "Former Postdoctoral Researchers",
+    "status": "alumni",
+    "members": [
+      {
+        "name": "Dr. Suman Saha",
+        "research": "Machining of additively manufactured parts",
+        "details": "Nov 2022 – Dec 2023",
+        "position": "Assistant Professor, IIT (ISM) Dhanbad"
+      },
+      {
+        "name": "Dr. Ankit Kumar",
+        "research": "Coating of additively manufactured parts",
+        "details": "Dec 2023 – Dec 2024",
+        "position": "Research Assistant Professor, Thapar University"
+      },
+      {
+        "name": "Dr. Ratnesh Raj",
+        "research": "Additive manufacturing of metamaterials",
+        "details": "June 2024 – June 2025",
+        "position": "Assistant Professor, Manipal University"
+      }
+    ]
+  },
+  {
+    "title": "Doctoral Alumni",
+    "status": "alumni",
+    "members": [
+      {
+        "name": "Pranith Kumar Reddy",
+        "research": "Digital light processing based additive manufacturing and sintering of 3-YSZ: Experimental and simulation studies",
+        "details": "Thesis defended 2 January 2026; supervisor: Gurminder Singh; co-supervisor: Prasanna Gandhi"
+      },
+      {
+        "name": "Neetesh Kumar",
+        "research": "EDM tool inserts via directed energy deposition: Characterization and machining study",
+        "details": "IIT Delhi; supervisor: Pulak Mohan Pandey; co-supervisors: Gurminder Singh and Sudarshan Ghosh"
+      },
+      {
+        "name": "Mehmet Akif",
+        "research": "Additive manufacturing of conductive PLA scaffolds for spine implants",
+        "details": "Inonu University, Turkey; co-supervision"
+      }
+    ]
+  },
+  {
+    "title": "Master’s and Dual Degree Alumni",
+    "status": "alumni",
+    "members": [
+      {
+        "name": "Nishad P. S.",
+        "research": "Generative design developments for patient-specific scaffolds",
+        "details": "MTech (Manufacturing)"
+      },
+      {
+        "name": "Timothee",
+        "research": "Numerical simulation of sintering in additive manufacturing",
+        "details": "MTech (Manufacturing)"
+      },
+      {
+        "name": "Prasham Shah",
+        "research": "Fabrication of nature-inspired polymer scaffolds using AM and PLA infiltration",
+        "details": "Dual Degree Master’s · 2024"
+      },
+      {
+        "name": "Ashish Singh",
+        "research": "Study of 3D printed pattern membranes with varying infill densities for hydrophobic surfaces",
+        "details": "MTech (MMM) · 2024"
+      },
+      {
+        "name": "Sagar Wadhai",
+        "research": "Tribological studies of AM zirconia with titanium in different lubricants",
+        "details": "MTech (Manufacturing) · 2024"
+      },
+      {
+        "name": "Bithal Parida",
+        "research": "Development of automated prostate biopsy system with continuous needle sampling",
+        "details": "Dual Degree Master’s · 2024; guide: Darshan Shah; co-guide: Gurminder Singh"
+      },
+      {
+        "name": "Digvijay Singh Chauhan",
+        "research": "Analysis of different lattice structures under compression",
+        "details": "MTech (Manufacturing) · 2025"
+      },
+      {
+        "name": "Sudeep Sapkota",
+        "research": "Experimental investigations into surface roughness in polymer additive manufacturing",
+        "details": "MTech (MMM) · 2025"
+      },
+      {
+        "name": "Neeraj Kumar",
+        "research": "Influence of process parameters on microstructure and machinability of laser DED Inconel 718",
+        "details": "Dual Degree Master’s · 2025"
+      },
+      {
+        "name": "Bhaskar Pegu",
+        "research": "Fast and accurate AM via continuous liquid interface production with dynamic curing",
+        "details": "Dual Degree Master’s · 2025"
+      },
+      {
+        "name": "Surbhi Srivastava",
+        "research": "Investigations into shape change behaviors of 3D-printed polymers",
+        "details": "Dual Degree Master’s · 2025"
+      }
+    ]
+  }
+]
