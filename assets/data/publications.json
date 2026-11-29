@@ -59,7 +59,7 @@
   {
     "year": 2026,
     "title": "Comparative Life Cycle and Machinability Assessment of Milling WAAM and Wrought Inconel 925",
-    "authors": "M Makhesana, A Jha, K Patel, Ş Şirin, G Singh, N Khanna",
+    "authors": "Mayur Makhesana, Anuj Jha, Kaushik Patel, Şenol Şirin, Gurminder Singh, and Navneet Khanna",
     "journal": "Journal of Materials Engineering and Performance 35 (8), 7934-7954",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lLCXzCsAAAAJ&citation_for_view=lLCXzCsAAAAJ:PR6Y55bgFSsC",
     "category": "journal"
@@ -91,7 +91,7 @@
   {
     "year": 2025,
     "title": "Digital light processing based additive manufacturing of 3-YSZ: A constitutive modeling driven finite element analysis for sintering shrinkage and deformation",
-    "authors": "PKR Puchakayla, P Gandhi, G Singh",
+    "authors": "Pranith Kumar Reddy Puchakayla, Prasanna Gandhi, and Gurminder Singh*",
     "journal": "Journal of Manufacturing Processes 156, 711-726",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lLCXzCsAAAAJ&citation_for_view=lLCXzCsAAAAJ:evX43VCCuoAC",
     "category": "journal"
@@ -99,7 +99,7 @@
   {
     "year": 2025,
     "title": "Tungsten Carbide-Cobalt Based Hardmetals via Additive Manufacturing: Insights into Processing–Structure–Property Relationships",
-    "authors": "R Raj, A Kumar, S Saha, G Singh",
+    "authors": "Ratnesh Raj, Ankit Kumar, Suman Saha and Gurminder Singh*",
     "journal": "Ceramics International",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lLCXzCsAAAAJ&citation_for_view=lLCXzCsAAAAJ:VLnqNzywnoUC",
     "category": "journal"
@@ -107,7 +107,7 @@
   {
     "year": 2025,
     "title": "Boron Carbide Reinforced M2 High-Speed Steel Composites via Directed Energy Deposition: Phase Formation, Microstructure, Hardness, and Wear Resistance",
-    "authors": "NK Sah, G Singh, PM Pandey, S Ghosh",
+    "authors": "Neetesh Kumar Shah, Gurminder Singh*, Sudarshan Ghosh, and Pulak Mohan Pandey",
     "journal": "Materials Chemistry and Physics, 131959",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lLCXzCsAAAAJ&citation_for_view=lLCXzCsAAAAJ:j8SEvjWlNXcC",
     "category": "journal"
@@ -115,15 +115,15 @@
   {
     "year": 2025,
     "title": "Extrusion-Based Additive Manufacturing and Sintering of Uniform and Graded 17-4 PH Stainless Steel Open-Cell Foams from MIM Feedstock",
-    "authors": "G Singh",
+    "authors": "Gurminder Singh*",
     "journal": "Materials Today Communications, 114250",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lLCXzCsAAAAJ&citation_for_view=lLCXzCsAAAAJ:2KloaMYe4IUC",
     "category": "journal"
   },
   {
     "year": 2025,
-    "title": "Additive Manufacturing via Rotational-Axis Fused Filament Fabrication of Poly L-Lactic Acid–Based Bioabsorbable Stent: Morphology, Mechanical, Degradation and Biocompatibility …",
-    "authors": "G Singh, S Kumar, K Walsh, CJ McMahon, W Ronan, ED O’Cearbhaill",
+    "title": "Additive Manufacturing via Rotational-Axis Fused Filament Fabrication of Poly L-Lactic Acid–Based Bioabsorbable Stent: Morphology, Mechanical, Degradation and Biocompatibility Properties",
+    "authors": "Gurminder Singh*, Sushil Kumar, Kevin Walsh, Colin J. McMahon, William Ronan, and Eoin D. O’Cearbhaill",
     "journal": "ACS Biomaterials Science & Engineering 11 (11), 6876-6892",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lLCXzCsAAAAJ&citation_for_view=lLCXzCsAAAAJ:JQOojiI6XY0C",
     "category": "journal"
@@ -131,7 +131,7 @@
   {
     "year": 2025,
     "title": "Comprehensive Surface Characterization to Reuse Waste Ti-6Al-4V Powder from Laser Powder Bed Fusion",
-    "authors": "D Debbarma, B Gaur, G Singh",
+    "authors": "Debasish Debbarma, Bhanupratap Gaur, and Gurminder Singh*",
     "journal": "Materials Chemistry and Physics, 131640",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lLCXzCsAAAAJ&citation_for_view=lLCXzCsAAAAJ:hkOj_22Ku90C",
     "category": "journal"
@@ -139,238 +139,55 @@
   {
     "year": 2025,
     "title": "Hybrid machine learning and finite element modeling for accurate prediction of sintering-induced deformation in material extrusion additive manufacturing",
-    "authors": "SB Ghantasala, G Singh",
+    "authors": "Sri Bharani Ghantasala and Gurminder Singh*",
     "journal": "Acta Materialia 296, 121225",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lLCXzCsAAAAJ&citation_for_view=lLCXzCsAAAAJ:WqliGbK-hY8C",
     "category": "journal"
   },
-   {
+  {
     "year": 2025,
-    "journal": "Journal of Applied Polymer Science",
-    "title": "Bio-Inspired Graded and Uniform Cylindrical Lattices Fabricated by Material Extrusion 3D Printing",
-    "category": "journal"
+    "journal": "Journal of Applied Polymer Science, e56551",
+    "title": "Bio-Inspired Graded and Uniform Cylindrical Lattices Fabricated by Material Extrusion 3D Printing: An Experimental and Numerical Investigation",
+    "category": "journal",
+    "authors": "Mehmet Akif Oymak, Erkan Bahce, and Gurminder Singh*",
+    "url": "https://scholar.google.com/scholar?q=%22Bio-Inspired%20Graded%20and%20Uniform%20Cylindrical%20Lattices%20Fabricated%20by%20Material%20Extrusion%203D%20Printing%3A%20An%20Experimental%20and%20Numerical%20Investigation%22",
+    "linkType": "Scholar search"
   },
   {
     "year": 2025,
-    "journal": "Journal of Polymer Research",
+    "journal": "Journal of Polymer Research 32(4), 150",
     "title": "Innovative PEEK membrane structure fabrication using non-solvent induced phase separation",
-    "category": "journal"
+    "category": "journal",
+    "authors": "Harish Vishnu Gunjal and Gurminder Singh*",
+    "url": "https://scholar.google.com/scholar?q=%22Innovative%20PEEK%20membrane%20structure%20fabrication%20using%20non-solvent%20induced%20phase%20separation%22",
+    "linkType": "Scholar search"
   },
   {
     "year": 2025,
     "journal": "Materials and Manufacturing Processes",
     "title": "Surface roughness study in cryogenic EDM of tool steel using novel copper electrode with channels fabricated by additive manufacturing",
-    "category": "journal"
+    "category": "journal",
+    "authors": "Gurminder Singh*, Narinder Singh and Pulak Mohan Pandey",
+    "url": "https://scholar.google.com/scholar?q=%22Surface%20roughness%20study%20in%20cryogenic%20EDM%20of%20tool%20steel%20using%20novel%20copper%20electrode%20with%20channels%20fabricated%20by%20additive%20manufacturing%22",
+    "linkType": "Scholar search"
   },
   {
     "year": 2025,
-    "journal": "Materials Characterization",
+    "journal": "Materials Characterization, 114752",
     "title": "Defects evolution during printing, debinding and sintering for additive manufacturing of yttria stabilized zirconia",
-    "category": "journal"
+    "category": "journal",
+    "authors": "Pranith Kumar Reddy Puchakayla, Bhaskar Pegu, Prasanna Gandhi, and Gurminder Singh*",
+    "url": "https://scholar.google.com/scholar?q=%22Defects%20evolution%20during%20printing%2C%20debinding%20and%20sintering%20for%20additive%20manufacturing%20of%20yttria%20stabilized%20zirconia%22",
+    "linkType": "Scholar search"
   },
   {
     "year": 2025,
-    "journal": "Acta Materialia",
+    "journal": "Acta Materialia 282, 120518",
     "title": "Shrinkage and deformation of material extrusion 3D printed parts during sintering: Numerical simulation and experimental validation",
-    "category": "journal"
-  },
-  {
-    "year": 2024,
-    "journal": "Engineering Science and Technology, an International Journal",
-    "title": "A review on process prerequisites and biomedical applications of additively manufactured zirconia",
-    "category": "journal"
-  },
-  {
-    "year": 2024,
-    "journal": "Silicon",
-    "title": "Prediction of Surface Roughness in Hybrid Magnetorheological Finishing of Silicon Using Machine Learning",
-    "category": "journal"
-  },
-  {
-    "year": 2024,
-    "journal": "Ceramics International",
-    "title": "Additive manufacturing of yttria-stabilized zirconia using digital light processing: Green density and surface roughness analysis",
-    "category": "journal"
-  },
-  {
-    "year": 2024,
-    "journal": "Journal of Alloys and Compounds",
-    "title": "Surface modification of Ti6Al4V alloy via advanced coatings",
-    "category": "journal"
-  },
-  {
-    "year": 2024,
-    "journal": "Journal of Thermoplastic Composite Materials",
-    "title": "Effect of unit cell shape and structure volume fraction on the mechanical and vibration properties of 3D printed lattice structures",
-    "category": "journal"
-  },
-  {
-    "year": 2024,
-    "journal": "Progress in Additive Manufacturing",
-    "title": "Additive manufacturing of aluminum Al 6061 alloy using metal injection molding granules",
-    "category": "journal"
-  },
-  {
-    "year": 2024,
-    "journal": "Polymer Composites",
-    "title": "Fused filament fabrication using stainless steel 316L-polymer blend",
-    "category": "journal"
-  },
-  {
-    "year": 2023,
-    "journal": "Sustainable Materials and Technologies",
-    "title": "Comparative environmental impact assessment of additive subtractive manufacturing processes for Inconel 625",
-    "category": "journal"
-  },
-  {
-    "year": 2023,
-    "journal": "Proceedings of the Institution of Mechanical Engineers, Part B",
-    "title": "Ultrasonic vibration assisted double disc chemo-magnetorheological finishing of silicon wafer",
-    "category": "journal"
-  },
-  {
-    "year": 2023,
-    "journal": "Journal of Thermoplastic Composite Materials",
-    "title": "Experimental-theoretical comparative analysis of PLA-based 3D lattice",
-    "category": "journal"
-  },
-  {
-    "year": 2022,
-    "journal": "Tungsten",
-    "title": "Additive manufacturing of tungsten, tungsten-based alloys, and tungsten-matrix composites",
-    "category": "journal"
-  },
-  {
-    "year": 2022,
-    "journal": "Journal of Engineering in Medicine",
-    "title": "Tissues and Organ Printing: An Evolution of Technology and Materials",
-    "category": "journal"
-  },
-  {
-    "year": 2022,
-    "journal": "Bioprinting",
-    "title": "Fused filament fabrication of polycaprolactone bioscaffolds",
-    "category": "journal"
-  },
-  {
-    "year": 2021,
-    "journal": "Additive Manufacturing",
-    "title": "Additive manufacturing of 17-4 PH steel using metal injection moulding feedstock",
-    "category": "journal"
-  },
-  {
-    "year": 2021,
-    "journal": "The International Journal of Advanced Manufacturing Technology",
-    "title": "Multi-objective optimization of solvent cast 3D printing process parameters for fabrication of biodegradable composite stents",
-    "category": "journal"
-  },
-  {
-    "year": 2021,
-    "journal": "The International Journal of Advanced Manufacturing Technology",
-    "title": "Copper additive manufacturing using MIM feedstock",
-    "category": "journal"
-  },
-  {
-    "year": 2021,
-    "journal": "Additive Manufacturing",
-    "title": "Copper extrusion 3D printing using MIM feedstock",
-    "category": "journal"
-  },
-  {
-    "year": 2021,
-    "journal": "Journal of Manufacturing Processes",
-    "title": "Advances in polymers for bio-additive manufacturing: A state-of-the-art review",
-    "category": "journal"
-  },
-  {
-    "year": 2020,
-    "journal": "Journal of Magnesium and Alloys",
-    "title": "On investigating the soda-lime shot blasting of AZ31 alloy",
-    "category": "journal"
-  },
-  {
-    "year": 2020,
-    "journal": "Proceedings of the Institution of Mechanical Engineers, Part B",
-    "title": "Electric discharge machining using rapid manufactured complex shape copper electrode with cryogenic cooling channel",
-    "category": "journal"
-  },
-  {
-    "year": 2020,
-    "journal": "Materials and Manufacturing Processes",
-    "title": "Parameters effect on electrical conductivity of copper fabricated by rapid manufacturing",
-    "category": "journal"
-  },
-  {
-    "year": 2020,
-    "journal": "Polymer Composites",
-    "title": "Characterization of three-dimensional printed thermal-stimulus polylactic acid-hydroxyapatite-based shape memory scaffolds",
-    "category": "journal"
-  },
-  {
-    "year": 2020,
-    "journal": "Rapid Prototyping Journal",
-    "title": "Rapid manufacturing of copper-graphene composites using a novel rapid tooling technique",
-    "category": "journal"
-  },
-  {
-    "year": 2020,
-    "journal": "Proceedings of the Institution of Mechanical Engineers, Part C",
-    "title": "Neck growth kinetics of ultrasonic sintering of copper",
-    "category": "journal"
-  },
-  {
-    "year": 2020,
-    "journal": "Journal of Advances in Materials and Processing Technology",
-    "title": "Design and analysis of long-stepped horn for ultrasonic assisted sintering",
-    "category": "journal"
-  },
-  {
-    "year": 2020,
-    "journal": "Proceedings of the Institution of Mechanical Engineers, Part C",
-    "title": "Electric discharge machining using rapid manufactured copper electrode",
-    "category": "journal"
-  },
-  {
-    "year": 2020,
-    "journal": "Journal of Manufacturing Processes",
-    "title": "Current status and future directions of Fused Deposition Modelling",
-    "category": "journal"
-  },
-  {
-    "year": 2019,
-    "journal": "Proceedings of the Institution of Mechanical Engineers, Part C",
-    "title": "Experimental investigations into mechanical and thermal properties of rapid manufactured copper parts",
-    "category": "journal"
-  },
-  {
-    "year": 2019,
-    "journal": "Materials Letters",
-    "title": "Topological ordered copper graphene composite foam",
-    "category": "journal"
-  },
-  {
-    "year": 2019,
-    "journal": "Materials Science and Engineering: A",
-    "title": "Uniform and graded copper open cell ordered foams",
-    "category": "journal"
-  },
-  {
-    "year": 2019,
-    "journal": "Journal of Manufacturing Processes",
-    "title": "Rapid manufacturing of copper components using 3D printing and ultrasonic assisted pressureless sintering",
-    "category": "journal"
-  },
-  {
-    "year": 2019,
-    "journal": "Materials Letters",
-    "title": "Ultrasonic assisted pressureless sintering for rapid manufacturing of complex copper components",
-    "category": "journal"
-  },
-  {
-    "year": 2017,
-    "journal": "International Journal of Nonlinear Sciences and Numerical Simulation",
-    "title": "Real-time swing-up and stabilization control of a cart-pendulum system with constrained cart movement",
-    "category": "journal"
+    "category": "journal",
+    "authors": "Sri Bharani Ghantasala, Gurminder Singh*, Jean-Michel Missiaen, and Didier Bouvard",
+    "url": "https://scholar.google.com/scholar?q=%22Shrinkage%20and%20deformation%20of%20material%20extrusion%203D%20printed%20parts%20during%20sintering%3A%20Numerical%20simulation%20and%20experimental%20validation%22",
+    "linkType": "Scholar search"
   },
   {
     "category": "conference",
@@ -409,6 +226,94 @@
     "note": "Best Poster Award"
   },
   {
+    "category": "book",
+    "year": 2025,
+    "title": "Machine Learning for Powder-Based Metal Additive Manufacturing",
+    "journal": "Elsevier",
+    "type": "Edited book"
+  },
+  {
+    "category": "journal",
+    "year": 2025,
+    "title": "Refined microstructure and mechanical properties of WAAM-fabricated IN-625 alloy through process parameter optimization",
+    "authors": "Ankit Kumar, Mayank Arun Sontakke, Gurminder Singh* and Rahul S. Mulik",
+    "journal": "Archives of Civil and Mechanical Engineering 25(4), 175",
+    "url": "https://scholar.google.com/scholar?q=%22Refined%20microstructure%20and%20mechanical%20properties%20of%20WAAM-fabricated%20IN-625%20alloy%20through%20process%20parameter%20optimization%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "category": "journal",
+    "year": 2025,
+    "title": "In-situ development of Fe-Cr-C hardfacing layer using advanced submerged arc welding",
+    "authors": "Arun Kumar, Gurminder Singh*, Abhishek Kumar Pandey, Sunil Pandey, and Pulak Mohan Pandey",
+    "journal": "Engineering Research Express 7(1), 015543",
+    "url": "https://scholar.google.com/scholar?q=%22In-situ%20development%20of%20Fe-Cr-C%20hardfacing%20layer%20using%20advanced%20submerged%20arc%20welding%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2024,
+    "journal": "Engineering Science and Technology, an International Journal 59, 101876",
+    "title": "A review on process prerequisites and biomedical applications of additively manufactured zirconia",
+    "category": "journal",
+    "authors": "Ratnesh Raj and Gurminder Singh*",
+    "url": "https://scholar.google.com/scholar?q=%22A%20review%20on%20process%20prerequisites%20and%20biomedical%20applications%20of%20additively%20manufactured%20zirconia%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2024,
+    "journal": "Silicon, 1–16",
+    "title": "Prediction of Surface Roughness in Hybrid Magnetorheological Finishing of Silicon Using Machine Learning",
+    "category": "journal",
+    "authors": "Mayank Srivastava, Gurminder Singh*, Kshitij Verma, Pulak M. Pandey, Prashant Singh Rana, and Navneet Khanna",
+    "url": "https://scholar.google.com/scholar?q=%22Prediction%20of%20Surface%20Roughness%20in%20Hybrid%20Magnetorheological%20Finishing%20of%20Silicon%20Using%20Machine%20Learning%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2024,
+    "journal": "Ceramics International 50(13), 22974–22988",
+    "title": "Additive manufacturing of yttria-stabilized zirconia using digital light processing: Green density and surface roughness analysis",
+    "category": "journal",
+    "authors": "Pranith Kumar Reddy, Prasanna Gandhi, and Gurminder Singh*",
+    "url": "https://scholar.google.com/scholar?q=%22Additive%20manufacturing%20of%20yttria-stabilized%20zirconia%20using%20digital%20light%20processing%3A%20Green%20density%20and%20surface%20roughness%20analysis%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2024,
+    "journal": "Journal of Alloys and Compounds, 174418",
+    "title": "Surface modification of Ti6Al4V alloy via advanced coatings: Mechanical, Tribological, Corrosion, Wetting, and Biocompatibility studies",
+    "category": "journal",
+    "authors": "Ankit Kumar and Gurminder Singh*",
+    "url": "https://scholar.google.com/scholar?q=%22Surface%20modification%20of%20Ti6Al4V%20alloy%20via%20advanced%20coatings%3A%20Mechanical%2C%20Tribological%2C%20Corrosion%2C%20Wetting%2C%20and%20Biocompatibility%20studies%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2024,
+    "journal": "Journal of Thermoplastic Composite Materials 37(5), 1841–1858",
+    "title": "Effect of unit cell shape and structure volume fraction on the mechanical and vibration properties of 3D printed lattice structures",
+    "category": "journal",
+    "authors": "Gurminder Singh*, Jasvinder Singh, Narinder Singh, Ilenia Farina, Francesco Colangelo, and Pulak Mohan Pandey",
+    "url": "https://scholar.google.com/scholar?q=%22Effect%20of%20unit%20cell%20shape%20and%20structure%20volume%20fraction%20on%20the%20mechanical%20and%20vibration%20properties%20of%203D%20printed%20lattice%20structures%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2024,
+    "journal": "Progress in Additive Manufacturing, 1–17",
+    "title": "Additive manufacturing of aluminum Al 6061 alloy using metal injection molding granules: green density, surface roughness, and tomography study",
+    "category": "journal",
+    "authors": "Swathi K. Manchili, Gurminder Singh*, Jean-Michel Missiaen, and Didier Bouvard",
+    "url": "https://scholar.google.com/scholar?q=%22Additive%20manufacturing%20of%20aluminum%20Al%206061%20alloy%20using%20metal%20injection%20molding%20granules%3A%20green%20density%2C%20surface%20roughness%2C%20and%20tomography%20study%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2024,
+    "journal": "Polymer Composites",
+    "title": "Fused filament fabrication using stainless steel 316L-polymer blend: Analysis and optimization for green density and surface roughness",
+    "category": "journal",
+    "authors": "Habika O’Connor, Gurminder Singh*, Ankit Kumar, Ryan Paetzold, Mert Celikin, and Eoin D. O’Cearbhaill",
+    "url": "https://scholar.google.com/scholar?q=%22Fused%20filament%20fabrication%20using%20stainless%20steel%20316L-polymer%20blend%3A%20Analysis%20and%20optimization%20for%20green%20density%20and%20surface%20roughness%22",
+    "linkType": "Scholar search"
+  },
+  {
     "category": "conference",
     "year": 2024,
     "title": "Role of green part density in additive manufacturing of yttria-stabilized zirconia via Digital Light Projection",
@@ -421,90 +326,6 @@
     "title": "Electron beam melting of Inconel 718, 738 and 625 alloys for aerospace applications: A review of microstructure and mechanical properties",
     "authors": "Yash Rampuria, Gurminder Singh*",
     "journal": "13th International Conference on Precision, Meso, Micro and Nano Engineering (COPEN 13), NIT Calicut, India"
-  },
-  {
-    "category": "conference",
-    "year": 2023,
-    "title": "Material Extrusion (MEX) Additive Manufacturing using MIM feedstocks: A versatile technique for the additive manufacturing of various metallic parts",
-    "authors": "Gurminder Singh, Swathi Manchili, Luis Olmos, Jean-Michel Missiaen, Didier Bouvard, Jean-Marc Chaix",
-    "journal": "Journées du GDR ALMA, Rouen, France"
-  },
-  {
-    "category": "conference",
-    "year": 2023,
-    "title": "Material Extrusion using MIM feedstocks: A versatile technique for the additive manufacturing of various metallic parts",
-    "authors": "Gurminder Singh, Swathi Manchili, Luis Olmos, Jean-Michel Missiaen, Didier Bouvard, Jean-Marc Chaix",
-    "journal": "THERMEC 2023, Vienna, Austria, July 2023"
-  },
-  {
-    "category": "conference",
-    "year": 2022,
-    "title": "Fabrication of copper heat sinks for power electronics by composite extrusion additive manufacturing and sintering",
-    "authors": "Rafik Safarbati, Marco Zago, Gurminder Singh, Jean-Michel Missiaen, Didier Bouvard, Jean-Marc Chaix, Faisal Balarabe and Yvan Avenas",
-    "journal": "Euro PM2022 International Powder Metallurgy Congress"
-  },
-  {
-    "category": "conference",
-    "year": 2022,
-    "title": "Fused Filament Fabrication of Bioresorbable Stent on a Rotating Mandrel",
-    "authors": "Gurminder Singh, Ryan Paetzold, Fergal Coulter and Eoin O’Cearbhaill",
-    "journal": "CIRP Conference on Biomanufacturing"
-  },
-  {
-    "category": "conference",
-    "year": 2022,
-    "title": "Development of a 3D Printed Benchtop Model of the Pulmonary System to Assist in the Development of a Device to Treat Large Pulmonary Thrombo-embolic Disease",
-    "authors": "Rachel Torreggiani, Gurminder Singh, William Torreggiani and Eoin O’Cearbhaill",
-    "journal": "CIRP Conference on Biomanufacturing"
-  },
-  {
-    "category": "conference",
-    "year": 2021,
-    "title": "Numerical simulation of solid-state sintering of copper parts fabricated by extrusion 3D printing using MIM feedstock",
-    "authors": "Gurminder Singh, Jean-Michel Missiaen, Didier Bouvard and Jean-Marc Chaix",
-    "journal": "Euro PM2021 International Powder Metallurgy Congress"
-  },
-  {
-    "category": "conference",
-    "year": 2021,
-    "title": "Experimental investigations of extrusion 3D printing and sintering of copper MIM feedstock",
-    "authors": "Gurminder Singh, Jean-Michel Missiaen, Didier Bouvard and Jean-Marc Chaix",
-    "journal": "Euro PM2021 International Powder Metallurgy Congress"
-  },
-  {
-    "category": "conference",
-    "year": 2019,
-    "title": "Comparison of PPC and LQR controller for stabilization of cart pendulum system: Simulation and real-time study",
-    "authors": "Gurminder Singh and Ashish Singla",
-    "journal": "4th International and 19th National Conference on Machines and Mechanisms (iNaCoMM 2019), Indian Institute of Technology Mandi, Himachal Pradesh, India"
-  },
-  {
-    "category": "conference",
-    "year": 2019,
-    "title": "Effect of unit cell shape and strut size on flexural properties of ordered copper foam",
-    "authors": "Gurminder Singh and Pulak M. Pandey",
-    "journal": "4th World Congress on Engineering and Applications (WCEA 2019), Bali, Indonesia"
-  },
-  {
-    "category": "conference",
-    "year": 2018,
-    "title": "Design and analysis of long-stepped horn for ultrasonic assisted sintering",
-    "authors": "Gurminder Singh and Pulak M. Pandey",
-    "journal": "21st International Conference on Advances in Materials and Processing Technology (AMPT), Dublin, Ireland"
-  },
-  {
-    "category": "conference",
-    "year": 2017,
-    "title": "Modeling, analysis and control of a single-stage linear inverted pendulum",
-    "authors": "Gurminder Singh and Ashish Singla",
-    "journal": "IEEE International Conference on Power, Control, Signals and Instrumentation Engineering, Saveetha Engineering College, Tamil Nadu, India, September 21–22, 2017"
-  },
-  {
-    "category": "conference",
-    "year": 2016,
-    "title": "Modeling and simulation of a passive mechanism based on four-bar mechanism for rehabilitation",
-    "authors": "Gurminder Singh, Ashish Singla, and Gurvinder Singh Virk",
-    "journal": "22nd National Conference on Mechanical Engineering and Technology, IIT (BHU), Varanasi, India, pp. 124–129"
   },
   {
     "category": "chapter",
@@ -528,11 +349,198 @@
     "journal": "Hybrid Composite Materials: Experimental and Theoretical Analysis, pp. 153–193"
   },
   {
+    "category": "book",
+    "year": 2024,
+    "title": "4D Printing of Composites: Methods and Applications",
+    "journal": "Elsevier",
+    "type": "Edited book"
+  },
+  {
+    "category": "book",
+    "year": 2024,
+    "title": "Green Composites Manufacturing: A Sustainable Approach",
+    "journal": "De Gruyter",
+    "type": "Edited book"
+  },
+  {
+    "year": 2023,
+    "journal": "Sustainable Materials and Technologies 37, e00682",
+    "title": "Comparative environmental impact assessment of additive subtractive manufacturing processes for Inconel 625: A life cycle analysis",
+    "category": "journal",
+    "authors": "Pratham Maheshwari, Navneet Khanna, Hussien Hegab, Gurminder Singh, and Murat Sarıkaya",
+    "url": "https://scholar.google.com/scholar?q=%22Comparative%20environmental%20impact%20assessment%20of%20additive%20subtractive%20manufacturing%20processes%20for%20Inconel%20625%3A%20A%20life%20cycle%20analysis%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2023,
+    "journal": "Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture, 09544054231178952",
+    "title": "Ultrasonic vibration assisted double disc chemo-magnetorheological finishing of silicon wafer: Experimental investigations and optimization for surface roughness",
+    "category": "journal",
+    "authors": "Mayank Srivastava, Gurminder Singh*, and Pulak M. Pandey",
+    "url": "https://scholar.google.com/scholar?q=%22Ultrasonic%20vibration%20assisted%20double%20disc%20chemo-magnetorheological%20finishing%20of%20silicon%20wafer%3A%20Experimental%20investigations%20and%20optimization%20for%20surface%20roughness%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2023,
+    "journal": "Journal of Thermoplastic Composite Materials, 08927057231165732",
+    "title": "Experimental-theoretical comparative analysis of PLA-based 3D lattice",
+    "category": "journal",
+    "authors": "Narinder Singh, Gurminder Singh*, Ilenia Farina, and Francesco Colangelo",
+    "url": "https://scholar.google.com/scholar?q=%22Experimental-theoretical%20comparative%20analysis%20of%20PLA-based%203D%20lattice%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "category": "conference",
+    "year": 2023,
+    "title": "Material Extrusion (MEX) Additive Manufacturing using MIM feedstocks: A versatile technique for the additive manufacturing of various metallic parts",
+    "authors": "Gurminder Singh, Swathi Manchili, Luis Olmos, Jean-Michel Missiaen, Didier Bouvard, Jean-Marc Chaix",
+    "journal": "Journées du GDR ALMA, Rouen, France"
+  },
+  {
+    "category": "conference",
+    "year": 2023,
+    "title": "Material Extrusion using MIM feedstocks: A versatile technique for the additive manufacturing of various metallic parts",
+    "authors": "Gurminder Singh, Swathi Manchili, Luis Olmos, Jean-Michel Missiaen, Didier Bouvard, Jean-Marc Chaix",
+    "journal": "THERMEC 2023, Vienna, Austria, July 2023"
+  },
+  {
     "category": "chapter",
     "year": 2023,
     "title": "Effect of post heat treatment on the properties of additive manufacturing parts",
     "authors": "Jasvinder Singh, Harprabhjot Singh, and Gurminder Singh*",
     "journal": "Innovative Processes and Materials in Additive Manufacturing, pp. 19–57, Woodhead Publishing"
+  },
+  {
+    "category": "book",
+    "year": 2023,
+    "title": "Handbook of Post-Processing in Additive Manufacturing",
+    "journal": "CRC Press",
+    "type": "Edited book"
+  },
+  {
+    "category": "journal",
+    "year": 2023,
+    "title": "Emerging progressive developments in the fibrous composites for acoustic applications",
+    "authors": "Shubham Sharma, P. Sudhakara, Jujhar Singh, Sunpreet Singh, and Gurminder Singh*",
+    "journal": "Journal of Manufacturing Processes 102, 443–477",
+    "url": "https://scholar.google.com/scholar?q=%22Emerging%20progressive%20developments%20in%20the%20fibrous%20composites%20for%20acoustic%20applications%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2022,
+    "journal": "Tungsten",
+    "title": "Additive manufacturing of tungsten, tungsten-based alloys, and tungsten-matrix composites",
+    "category": "journal",
+    "authors": "Shuaihang Pan, Gongcheng Yao, Yinan Cui, Fanshi Meng, Chuan Luo, Tianqi Zheng, and Gurminder Singh",
+    "url": "https://scholar.google.com/scholar?q=%22Additive%20manufacturing%20of%20tungsten%2C%20tungsten-based%20alloys%2C%20and%20tungsten-matrix%20composites%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2022,
+    "journal": "Journal of Engineering in Medicine",
+    "title": "Tissues and Organ Printing: An Evolution of Technology and Materials",
+    "category": "journal",
+    "authors": "Gurminder Singh*, Sunpreet Singh, Raman Kumar, and Sreeram Ramakrishna",
+    "url": "https://scholar.google.com/scholar?q=%22Tissues%20and%20Organ%20Printing%3A%20An%20Evolution%20of%20Technology%20and%20Materials%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2022,
+    "journal": "Bioprinting",
+    "title": "Fused filament fabrication of polycaprolactone bio scaffolds: Influence of fabrication parameters and thermal environment on geometric fidelity and mechanical properties",
+    "category": "journal",
+    "authors": "Ryan Paetzold, Fergal Coulter, Gurminder Singh, Dany Kelly, Eoin O’Cearbhaill",
+    "url": "https://scholar.google.com/scholar?q=%22Fused%20filament%20fabrication%20of%20polycaprolactone%20bio%20scaffolds%3A%20Influence%20of%20fabrication%20parameters%20and%20thermal%20environment%20on%20geometric%20fidelity%20and%20mechanical%20properties%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "category": "conference",
+    "year": 2022,
+    "title": "Fabrication of copper heat sinks for power electronics by composite extrusion additive manufacturing and sintering",
+    "authors": "Rafik Safarbati, Marco Zago, Gurminder Singh, Jean-Michel Missiaen, Didier Bouvard, Jean-Marc Chaix, Faisal Balarabe and Yvan Avenas",
+    "journal": "Euro PM2022 International Powder Metallurgy Congress"
+  },
+  {
+    "category": "conference",
+    "year": 2022,
+    "title": "Fused Filament Fabrication of Bioresorbable Stent on a Rotating Mandrel",
+    "authors": "Gurminder Singh, Ryan Paetzold, Fergal Coulter and Eoin O’Cearbhaill",
+    "journal": "CIRP Conference on Biomanufacturing"
+  },
+  {
+    "category": "conference",
+    "year": 2022,
+    "title": "Development of a 3D Printed Benchtop Model of the Pulmonary System to Assist in the Development of a Device to Treat Large Pulmonary Thrombo-embolic Disease",
+    "authors": "Rachel Torreggiani, Gurminder Singh, William Torreggiani and Eoin O’Cearbhaill",
+    "journal": "CIRP Conference on Biomanufacturing"
+  },
+  {
+    "category": "journal",
+    "year": 2022,
+    "title": "Environmentally conscious biomedical implant manufacturing method",
+    "authors": "Gurvinderpal Singh Sodhi, Vikrant Bhakar, Gurminder Singh*, P M Pandey and Shuaishang Pan",
+    "journal": "Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering",
+    "url": "https://scholar.google.com/scholar?q=%22Environmentally%20conscious%20biomedical%20implant%20manufacturing%20method%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2021,
+    "journal": "Additive Manufacturing",
+    "title": "Additive manufacturing of 17-4 PH steel using metal injection moulding feedstock: analysis of 3D extrusion printing, debinding and sintering",
+    "category": "journal",
+    "authors": "Gurminder Singh*, Jean-Michel Missiaen, Didier Bouvard and Jean-Marc Chaix",
+    "url": "https://scholar.google.com/scholar?q=%22Additive%20manufacturing%20of%2017-4%20PH%20steel%20using%20metal%20injection%20moulding%20feedstock%3A%20analysis%20of%203D%20extrusion%20printing%2C%20debinding%20and%20sintering%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2021,
+    "journal": "The International Journal of Advanced Manufacturing Technology, 1–14",
+    "title": "Multi-objective optimization of solvent cast 3D printing process parameters for fabrication of biodegradable composite stents",
+    "category": "journal",
+    "authors": "Jasvinder Singh, Gurminder Singh* and Pulak M Pandey",
+    "url": "https://scholar.google.com/scholar?q=%22Multi-objective%20optimization%20of%20solvent%20cast%203D%20printing%20process%20parameters%20for%20fabrication%20of%20biodegradable%20composite%20stents%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2021,
+    "journal": "The International Journal of Advanced Manufacturing Technology, 1–14",
+    "title": "Copper additive manufacturing using MIM feedstock: adjustment of printing, debinding, and sintering parameters for processing dense and defectless parts",
+    "category": "journal",
+    "authors": "Gurminder Singh*, Jean-Michel Missiaen, Didier Bouvard and Jean-Marc Chaix",
+    "url": "https://scholar.google.com/scholar?q=%22Copper%20additive%20manufacturing%20using%20MIM%20feedstock%3A%20adjustment%20of%20printing%2C%20debinding%2C%20and%20sintering%20parameters%20for%20processing%20dense%20and%20defectless%20parts%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2021,
+    "journal": "Additive Manufacturing 38",
+    "title": "Copper extrusion 3D printing using MIM feedstock: process parameters study and optimization for green density and surface roughness",
+    "category": "journal",
+    "authors": "Gurminder Singh*, Jean-Michel Missiaen, Didier Bouvard and Jean-Marc Chaix",
+    "url": "https://scholar.google.com/scholar?q=%22Copper%20extrusion%203D%20printing%20using%20MIM%20feedstock%3A%20process%20parameters%20study%20and%20optimization%20for%20green%20density%20and%20surface%20roughness%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2021,
+    "journal": "Journal of Manufacturing Processes",
+    "title": "Advances in polymers for bio-Additive manufacturing A State of Art Review",
+    "category": "journal",
+    "authors": "Narinder Singh and Gurminder Singh*",
+    "url": "https://scholar.google.com/scholar?q=%22Advances%20in%20polymers%20for%20bio-Additive%20manufacturing%20A%20State%20of%20Art%20Review%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "category": "conference",
+    "year": 2021,
+    "title": "Numerical simulation of solid-state sintering of copper parts fabricated by extrusion 3D printing using MIM feedstock",
+    "authors": "Gurminder Singh, Jean-Michel Missiaen, Didier Bouvard and Jean-Marc Chaix",
+    "journal": "Euro PM2021 International Powder Metallurgy Congress"
+  },
+  {
+    "category": "conference",
+    "year": 2021,
+    "title": "Experimental investigations of extrusion 3D printing and sintering of copper MIM feedstock",
+    "authors": "Gurminder Singh, Jean-Michel Missiaen, Didier Bouvard and Jean-Marc Chaix",
+    "journal": "Euro PM2021 International Powder Metallurgy Congress"
   },
   {
     "category": "chapter",
@@ -542,11 +550,141 @@
     "journal": "Additive Manufacturing with Functionalized Nanomaterials"
   },
   {
+    "year": 2020,
+    "journal": "Journal of Magnesium and Alloys",
+    "title": "On investigating the soda-lime shot blasting of AZ31 alloy: effects on surface roughness, material removal rate, corrosion resistance, and bioactivity",
+    "category": "journal",
+    "authors": "Gurminder Singh*, Sunpreet Singh and Sreeram Ramakrishna",
+    "url": "https://scholar.google.com/scholar?q=%22On%20investigating%20the%20soda-lime%20shot%20blasting%20of%20AZ31%20alloy%3A%20effects%20on%20surface%20roughness%2C%20material%20removal%20rate%2C%20corrosion%20resistance%2C%20and%20bioactivity%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2020,
+    "journal": "Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture",
+    "title": "Electric discharge machining using rapid manufactured complex shape copper electrode with cryogenic cooling channel",
+    "category": "journal",
+    "authors": "Jagtar Singh, Gurminder Singh and Pulak M Pandey",
+    "url": "https://scholar.google.com/scholar?q=%22Electric%20discharge%20machining%20using%20rapid%20manufactured%20complex%20shape%20copper%20electrode%20with%20cryogenic%20cooling%20channel%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2020,
+    "journal": "Materials and Manufacturing Processes",
+    "title": "Parameters effect on electrical conductivity of copper fabricated by rapid manufacturing",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Parameters%20effect%20on%20electrical%20conductivity%20of%20copper%20fabricated%20by%20rapid%20manufacturing%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2020,
+    "journal": "Polymer Composites",
+    "title": "Characterization of three-dimensional printed thermal-stimulus polylactic acid-hydroxyapatite-based shape memory scaffolds",
+    "category": "journal",
+    "authors": "Gurminder Singh, Sunpreet Singh, Raman Kumar, Ranvijay Kumar, and Seeram Ramakrishna",
+    "url": "https://scholar.google.com/scholar?q=%22Characterization%20of%20three-dimensional%20printed%20thermal-stimulus%20polylactic%20acid-hydroxyapatite-based%20shape%20memory%20scaffolds%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2020,
+    "journal": "Rapid Prototyping Journal",
+    "title": "Rapid manufacturing of copper-graphene composites using a novel rapid tooling technique",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Rapid%20manufacturing%20of%20copper-graphene%20composites%20using%20a%20novel%20rapid%20tooling%20technique%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2020,
+    "journal": "Proceedings of the Institution of Mechanical Engineers, Part C",
+    "title": "Neck growth kinetics of ultrasonic sintering of copper",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Neck%20growth%20kinetics%20of%20ultrasonic%20sintering%20of%20copper%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2020,
+    "journal": "Journal of Advances in Materials and Processing Technology",
+    "title": "Design and analysis of long-stepped horn for ultrasonic assisted sintering",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Design%20and%20analysis%20of%20long-stepped%20horn%20for%20ultrasonic%20assisted%20sintering%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2020,
+    "journal": "Proceedings of the Institution of Mechanical Engineers, Part C",
+    "title": "Electric discharge machining using rapid manufactured copper electrode",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Electric%20discharge%20machining%20using%20rapid%20manufactured%20copper%20electrode%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2020,
+    "journal": "Journal of Manufacturing Processes 55, 288–306",
+    "title": "Current status and future directions of Fused Deposition Modelling",
+    "category": "journal",
+    "authors": "Sunpreet Singh, Gurminder Singh and Seeram Ramakrishna",
+    "url": "https://scholar.google.com/scholar?q=%22Current%20status%20and%20future%20directions%20of%20Fused%20Deposition%20Modelling%22",
+    "linkType": "Scholar search"
+  },
+  {
     "category": "chapter",
     "year": 2020,
     "title": "Role of additive manufacturing in Industry 4.0 for maintenance engineering",
     "authors": "Arun Kumar, Gurminder Singh*, Ravinder Pal Singh and Pulak M Pandey",
     "journal": "Applications and Challenges of Maintenance and Safety Engineering in Industry 4.0"
+  },
+  {
+    "year": 2019,
+    "journal": "Proceedings of the Institution of Mechanical Engineers, Part C",
+    "title": "Experimental investigations into mechanical and thermal properties of rapid manufactured copper parts",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Experimental%20investigations%20into%20mechanical%20and%20thermal%20properties%20of%20rapid%20manufactured%20copper%20parts%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2019,
+    "journal": "Materials Letters",
+    "title": "Topological ordered copper graphene composite foam",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Topological%20ordered%20copper%20graphene%20composite%20foam%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2019,
+    "journal": "Materials Science and Engineering: A",
+    "title": "Uniform and graded copper open cell ordered foams",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Uniform%20and%20graded%20copper%20open%20cell%20ordered%20foams%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2019,
+    "journal": "Journal of Manufacturing Processes",
+    "title": "Rapid manufacturing of copper components using 3D printing and ultrasonic assisted pressureless sintering",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Rapid%20manufacturing%20of%20copper%20components%20using%203D%20printing%20and%20ultrasonic%20assisted%20pressureless%20sintering%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "year": 2019,
+    "journal": "Materials Letters",
+    "title": "Ultrasonic assisted pressureless sintering for rapid manufacturing of complex copper components",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Ultrasonic%20assisted%20pressureless%20sintering%20for%20rapid%20manufacturing%20of%20complex%20copper%20components%22",
+    "linkType": "Scholar search"
+  },
+  {
+    "category": "conference",
+    "year": 2019,
+    "title": "Comparison of PPC and LQR controller for stabilization of cart pendulum system: Simulation and real-time study",
+    "authors": "Gurminder Singh and Ashish Singla",
+    "journal": "4th International and 19th National Conference on Machines and Mechanisms (iNaCoMM 2019), Indian Institute of Technology Mandi, Himachal Pradesh, India"
+  },
+  {
+    "category": "conference",
+    "year": 2019,
+    "title": "Effect of unit cell shape and strut size on flexural properties of ordered copper foam",
+    "authors": "Gurminder Singh and Pulak M. Pandey",
+    "journal": "4th World Congress on Engineering and Applications (WCEA 2019), Bali, Indonesia"
   },
   {
     "category": "chapter",
@@ -577,31 +715,32 @@
     "journal": "Advances in Interdisciplinary Engineering, Lecture Notes in Mechanical Engineering, Springer, Singapore"
   },
   {
-    "category": "book",
-    "year": 2025,
-    "title": "Machine Learning for Powder-Based Metal Additive Manufacturing",
-    "journal": "Elsevier",
-    "type": "Edited book"
+    "category": "conference",
+    "year": 2018,
+    "title": "Design and analysis of long-stepped horn for ultrasonic assisted sintering",
+    "authors": "Gurminder Singh and Pulak M. Pandey",
+    "journal": "21st International Conference on Advances in Materials and Processing Technology (AMPT), Dublin, Ireland"
   },
   {
-    "category": "book",
-    "year": 2024,
-    "title": "4D Printing of Composites: Methods and Applications",
-    "journal": "Elsevier",
-    "type": "Edited book"
+    "year": 2017,
+    "journal": "International Journal of Nonlinear Sciences and Numerical Simulation",
+    "title": "Real-time swing-up and stabilization control of a cart-pendulum system with constrained cart movement",
+    "category": "journal",
+    "url": "https://scholar.google.com/scholar?q=%22Real-time%20swing-up%20and%20stabilization%20control%20of%20a%20cart-pendulum%20system%20with%20constrained%20cart%20movement%22",
+    "linkType": "Scholar search"
   },
   {
-    "category": "book",
-    "year": 2024,
-    "title": "Green Composites Manufacturing: A Sustainable Approach",
-    "journal": "De Gruyter",
-    "type": "Edited book"
+    "category": "conference",
+    "year": 2017,
+    "title": "Modeling, analysis and control of a single-stage linear inverted pendulum",
+    "authors": "Gurminder Singh and Ashish Singla",
+    "journal": "IEEE International Conference on Power, Control, Signals and Instrumentation Engineering, Saveetha Engineering College, Tamil Nadu, India, September 21–22, 2017"
   },
   {
-    "category": "book",
-    "year": 2023,
-    "title": "Handbook of Post-Processing in Additive Manufacturing",
-    "journal": "CRC Press",
-    "type": "Edited book"
+    "category": "conference",
+    "year": 2016,
+    "title": "Modeling and simulation of a passive mechanism based on four-bar mechanism for rehabilitation",
+    "authors": "Gurminder Singh, Ashish Singla, and Gurvinder Singh Virk",
+    "journal": "22nd National Conference on Mechanical Engineering and Technology, IIT (BHU), Varanasi, India, pp. 124–129"
   }
 ]
