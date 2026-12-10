@@ -64,7 +64,8 @@
         "name": "Dr. Suman Saha",
         "research": "Machining of additively manufactured parts",
         "details": "Nov 2022 – Dec 2023",
-        "position": "Assistant Professor, IIT (ISM) Dhanbad"
+        "position": "Assistant Professor, IIT (ISM) Dhanbad, Jharkhand, India",
+        "linkedin": "https://www.linkedin.com/in/suman-saha-a6524b147/"
       },
       {
         "name": "Dr. Ankit Kumar",
@@ -76,7 +77,8 @@
         "name": "Dr. Ratnesh Raj",
         "research": "Additive manufacturing of metamaterials",
         "details": "June 2024 – June 2025",
-        "position": "Assistant Professor, NIT Patna"
+        "position": "Assistant Professor, Department of Mechanical Engineering, NIT Patna, Bihar, India",
+        "linkedin": "https://www.linkedin.com/in/ratnesh-raj-05627b9b/"
       }
     ]
   },
@@ -85,9 +87,11 @@
     "status": "alumni",
     "members": [
       {
-        "name": "Pranith Kumar Reddy",
+        "name": "P. Pranith Kumar Reddy",
         "research": "Digital light processing based additive manufacturing and sintering of 3-YSZ: Experimental and simulation studies",
-        "details": "Thesis defended 2 January 2026; supervisor: Gurminder Singh; co-supervisor: Prasanna Gandhi"
+        "details": "Thesis defended 2 January 2026; supervisor: Gurminder Singh; co-supervisor: Prasanna Gandhi",
+        "position": "Research & Product Development Manager, Laxmi Dental Ltd., Boisar, Maharashtra, India",
+        "linkedin": "https://www.linkedin.com/in/pranithkrreddy1990"
       },
       {
         "name": "Neetesh Kumar",
@@ -111,9 +115,11 @@
         "details": "MTech (Manufacturing)"
       },
       {
-        "name": "Timothee",
+        "name": "Timothee Iradukunda",
         "research": "Numerical simulation of sintering in additive manufacturing",
-        "details": "MTech (Manufacturing)"
+        "details": "MTech (Manufacturing)",
+        "position": "Marie Skłodowska-Curie Actions (MSCA) Doctoral Researcher (PhD 13 – REFFRACTUER Doctoral Network), Laboratoire de Mécanique Gabriel Lamé (LaMé) & TATA Steel Netherlands, Orléans, France",
+        "linkedin": "https://www.linkedin.com/in/itimothee21"
       },
       {
         "name": "Prasham Shah",
@@ -123,7 +129,9 @@
       {
         "name": "Ashish Singh",
         "research": "Study of 3D printed pattern membranes with varying infill densities for hydrophobic surfaces",
-        "details": "MTech (MMM) · 2024"
+        "details": "MTech (MMM) · 2024",
+        "position": "Deputy Manager, Research & Development, Volvo Eicher Commercial Vehicles, Indore, Madhya Pradesh, India",
+        "linkedin": "https://www.linkedin.com/in/ashish-singh-327600244/"
       },
       {
         "name": "Sagar Wadhai",
@@ -159,6 +167,17 @@
         "name": "Surbhi Srivastava",
         "research": "Investigations into shape change behaviors of 3D-printed polymers",
         "details": "Dual Degree Master’s · 2025"
+      }
+    ]
+  },
+  {
+    "title": "Other Alumni",
+    "status": "alumni",
+    "members": [
+      {
+        "name": "Aniruddh Goyal",
+        "position": "Senior Associate, Meesho, Bangalore, India",
+        "linkedin": "https://www.linkedin.com/in/aniruddhgoyal"
       }
     ]
   }
